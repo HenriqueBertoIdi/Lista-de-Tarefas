@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lista de tarefas</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main>
+    <h1>Lista de tarefas</h1>
+    <form id="cadastro">
+      <label for="descricao">Nova tarefa</label>
+      <div class="entrada">
+        <input id="descricao" type="text" required autocomplete="off" placeholder="O que você precisa fazer?">
+        <button class="principal">Adicionar</button>
+      </div>
+    </form>
+    <section aria-labelledby="titulo">
+      <h2 id="titulo">Minhas tarefas</h2>
+      <p id="vazio"></p>
+      <ul id="lista"></ul>
+      <button id="mostrar" hidden></button>
+    </section>
+    <p id="aviso" role="status"></p>
+  </main>
+</body>
+</html>
